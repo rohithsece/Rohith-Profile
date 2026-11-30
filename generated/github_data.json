@@ -3,7 +3,7 @@
     "login": "rohithsece",
     "name": null,
     "bio": null,
-    "public_repos": 6,
+    "public_repos": 7,
     "followers": 0,
     "following": 1,
     "avatar_url": "https://avatars.githubusercontent.com/u/182236944?v=4",
@@ -11,6 +11,17 @@
     "created_at": "2024-09-20T13:13:29Z"
   },
   "repos": [
+    {
+      "name": "Condense",
+      "full_name": "rohithsece/Condense",
+      "html_url": "https://github.com/rohithsece/Condense",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "updated_at": "2026-11-29T17:06:58Z"
+    },
     {
       "name": "Rohith-Profile",
       "full_name": "rohithsece/Rohith-Profile",
@@ -86,7 +97,7 @@
     ],
     [
       "JavaScript",
-      1
+      2
     ]
   ],
   "contributions": [
@@ -447,6 +458,7 @@
     0,
     0,
     0,
+    1,
     0
   ],
   "error": null
