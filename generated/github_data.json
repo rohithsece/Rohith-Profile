@@ -3,7 +3,7 @@
     "login": "rohithsece",
     "name": null,
     "bio": null,
-    "public_repos": 9,
+    "public_repos": 10,
     "followers": 0,
     "following": 1,
     "avatar_url": "https://avatars.githubusercontent.com/u/182236944?v=4",
@@ -11,6 +11,17 @@
     "created_at": "2024-09-20T13:13:29Z"
   },
   "repos": [
+    {
+      "name": "RAG-code-generator",
+      "full_name": "rohithsece/RAG-code-generator",
+      "html_url": "https://github.com/rohithsece/RAG-code-generator",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "updated_at": "2026-12-18T09:04:09Z"
+    },
     {
       "name": "Schneider-electric-Hackathon",
       "full_name": "rohithsece/Schneider-electric-Hackathon",
@@ -114,11 +125,11 @@
   "total_stars": 0,
   "top_languages": [
     [
-      "JavaScript",
-      3
+      "Python",
+      4
     ],
     [
-      "Python",
+      "JavaScript",
       3
     ],
     [
@@ -488,7 +499,8 @@
     0,
     0,
     0,
-    2
+    2,
+    6
   ],
   "error": null
 }
