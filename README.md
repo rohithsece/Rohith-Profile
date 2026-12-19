@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src="./generated/ascii.svg" alt="ASCII portrait of Rohith S" width="720" />
+  <img src="./generated/ascii.svg" alt="ASCII portrait of Rohith S" width="600" />
 </p>
 
 <p align="center">
